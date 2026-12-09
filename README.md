@@ -1,3 +1,6 @@
+<p align="center"><img src="BindForge-banner.png"></p>
+
+
 # BindForge
 
 **Find unused keys. Bind smarter. Keep your setup safe.**
